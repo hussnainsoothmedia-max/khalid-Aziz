@@ -1,0 +1,99 @@
+/* Khalid Aziz tokens. Generated from docs/tokens.json; change values there first. */
+@font-face{font-family:"Archivo Expanded";src:url("../fonts/ArchivoExpanded-Variable.woff2") format("woff2");font-weight:300 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("../fonts/HankenGrotesk-Variable.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root,[data-theme="light"]{
+  --page:#f7fafb;
+  --page-alt:#eef1f2;
+  --raised:#fcfefe;
+  --ink:#17212b;
+  --ink-muted:#4c5966;
+  --line:#dbe1e4;
+  --line-strong:#6d7d8a;
+  --accent:#07dbdf;
+  --action:var(--accent);
+  --action-hover:#05c2c6;
+  --on-action:#17212b;
+  --link:var(--ink);
+  --focus:var(--ink);
+  --handled:#e4e9eb;
+  --on-handled:#17212b;
+  --success:#0a6647;
+  --danger:#b3261e;
+  --shadow-float:0 12px 32px -8px #17212b33;
+}
+[data-theme="dark"]{
+  --page:#17212b;
+  --page-alt:#1e2a36;
+  --raised:#233140;
+  --ink:#f3f8fa;
+  --ink-muted:#b0bdc8;
+  --line:#364654;
+  --line-strong:#8294a2;
+  --accent:#07dbdf;
+  --action:var(--accent);
+  --action-hover:#63ecef;
+  --on-action:#17212b;
+  --link:var(--ink);
+  --focus:var(--ink);
+  --handled:#34434f;
+  --on-handled:#f3f8fa;
+  --success:#74d6ab;
+  --danger:#ffa89d;
+  --shadow-float:0 12px 32px -8px #0b1117cc;
+}
+[data-theme="light-blue"]{
+  --page:#ddf1fa;
+  --page-alt:#eef7fb;
+  --raised:#f8fcfe;
+  --ink:#17212b;
+  --ink-muted:#3b4a57;
+  --line:#b7ccd7;
+  --line-strong:#546c7c;
+  --accent:#07dbdf;
+  --action:var(--accent);
+  --action-hover:#05c2c6;
+  --on-action:#17212b;
+  --link:var(--ink);
+  --focus:var(--ink);
+  --handled:#f8fcfe;
+  --on-handled:#17212b;
+  --success:#07553b;
+  --danger:#9c1d15;
+  --shadow-float:0 12px 32px -8px #17212b33;
+}
+:root{
+  --font-display:"Archivo Expanded", "Arial Black", Arial, sans-serif;
+  --font-text:"Hanken Grotesk", "Segoe UI", Arial, sans-serif;
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-6:24px;
+  --space-8:32px;
+  --space-12:48px;
+  --space-16:64px;
+  --space-24:96px;
+  --space-32:128px;
+  --radius-pixel:1px;
+  --radius-inner:4px;
+  --radius-base:8px;
+  --container:1200px;
+  --measure:58ch;
+  --control:48px;
+  --control-small:44px;
+  --cut:28px;
+  --duration-quick:160ms;
+  --duration-move:320ms;
+  --duration-enter:700ms;
+  --ease-settle:cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+.t-display{font-family:var(--font-display);font-size:61px;line-height:64px;font-weight:800;letter-spacing:-0.025em;}
+.t-title{font-family:var(--font-display);font-size:39px;line-height:44px;font-weight:800;letter-spacing:-0.02em;}
+.t-heading{font-family:var(--font-display);font-size:25px;line-height:31px;font-weight:700;letter-spacing:-0.01em;}
+.t-subheading{font-family:var(--font-display);font-size:20px;line-height:26px;font-weight:700;letter-spacing:-0.005em;}
+.t-quote{font-family:var(--font-display);font-size:31px;line-height:42px;font-weight:300;letter-spacing:-0.015em;}
+.t-numeral{font-family:var(--font-display);font-size:76px;line-height:76px;font-weight:300;letter-spacing:-0.04em;}
+.t-lead{font-family:var(--font-text);font-size:20px;line-height:30px;font-weight:400;}
+.t-body{font-family:var(--font-text);font-size:17px;line-height:27px;font-weight:400;}
+.t-label{font-family:var(--font-text);font-size:16px;line-height:22px;font-weight:600;}
+.t-small{font-family:var(--font-text);font-size:15px;line-height:22px;font-weight:400;}
